@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Oumaima & Issam ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  background:radial-gradient(ellipse at center,#30251e,#100d0c 85%);
+  color:#e9d9bc;
+  font-family:'Cormorant Garamond',serif;
+  overflow-x:hidden;
+}
+
+header {
+  text-align:center;
+  padding:65px 15px 35px;
+}
+
+.small {
+  color:#b79a6b;
+  letter-spacing:5px;
+  font-size:11px;
+}
+
+h1 {
+  font-family:'Great Vibes',cursive;
+  font-size:65px;
+  font-weight:400;
+  color:#e8d2a9;
+  margin:18px 0;
+}
+
+header p {
+  font-size:18px;
+  font-style:italic;
+  color:#bba98e;
+}
+
+.line {
+  width:65px;
+  height:1px;
+  background:#b99b6a;
+  margin:25px auto;
+}
+
+.scene {
+  max-width:750px;
+  margin:55px auto;
+  padding:0 20px;
+  text-align:center;
+}
+
+.scene img {
+  width:100%;
+  max-height:430px;
+  object-fit:cover;
+  border:1px solid #9d8055;
+  padding:6px;
+  background:#211a15;
+  box-shadow:0 15px 45px #0008;
+  transition:.5s;
+}
+
+.scene img:hover {
+  transform:scale(1.015);
+}
+
+.scene h2 {
+  font-family:'Great Vibes',cursive;
+  font-size:42px;
+  color:#dfc394;
+  margin:22px 0 8px;
+}
+
+.scene .description {
+  font-style:italic;
+  color:#a99578;
+  font-size:17px;
+}
+
+.chat {
+  max-width:520px;
+  margin:25px auto;
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+}
+
+.message {
+  padding:14px 18px;
+  max-width:85%;
+  font-size:18px;
+  line-height:1.5;
+  animation:fade .8s ease;
+}
+
+.her {
+  align-self:flex-start;
+  text-align:left;
+  border-left:2px solid #c49c70;
+  background:#292019;
+}
+
+.him {
+  align-self:flex-end;
+  text-align:right;
+  border-right:2px solid #ad7770;
+  background:#38251f;
+}
+
+.name {
+  display:block;
+  font-size:11px;
+  letter-spacing:2px;
+  color:#c5a578;
+  margin-bottom:5px;
+}
+
+@keyframes fade {
+  from {
+    opacity:0;
+    transform:translateY(15px);
+  }
+  to {
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+button {
+  background:transparent;
+  color:#e5c99b;
+  border:1px solid #ad8a5e;
+  padding:13px 30px;
+  font-family:inherit;
+  font-size:17px;
+  cursor:pointer;
+  transition:.3s;
+  margin:10px;
+}
+
+button:hover {
+  background:#ad8a5e;
+  color:#17110d;
+}
+
+.controls {
+  text-align:center;
+  padding:20px;
+}
+
+#final {
+  display:none;
+  text-align:center;
+  padding:65px 20px;
+  animation:fade 1.5s;
+}
+
+#final h2 {
+  font-family:'Great Vibes',cursive;
+  font-size:55px;
+  color:#e8c99a;
+}
+
+#final p {
+  max-width:450px;
+  margin:20px auto;
+  font-size:21px;
+  line-height:1.7;
+  font-style:italic;
+}
+
+footer {
+  text-align:center;
+  padding:35px 15px;
+  color:#887457;
+  font-size:12px;
+  letter-spacing:3px;
+}
+
+.heart {
+  position:fixed;
+  bottom:-30px;
+  color:#bd8b79;
+  animation:float 8s linear forwards;
+  pointer-events:none;
+  z-index:5;
+}
+
+@keyframes float {
+  to {
+    transform:translateY(-110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+@media(max-width:500px) {
+  h1 {font-size:52px;}
+  .scene h2 {font-size:37px;}
+  .message {font-size:17px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="small">A STORY WRITTEN BY TWO HEARTS</div>
+
+  <h1>Oumaima & Issam</h1>
+
+  <p>Somewhere between dreams and eternity...</p>
+
+  <div class="line"></div>
+
+  <p>Two souls. One beautiful story.</p>
+</header>
+
+
+<!-- SCENE 1 -->
+
+<section class="scene">
+
+  <img
+  src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1000"
+  alt="Romantic couple">
+
+  <h2>The First Encounter</h2>
+
+  <p class="description">
+    A beautiful beginning, beneath a quiet evening sky.
+  </p>
+
+  <div class="chat">
+
+    <div class="message her">
+      <span class="name">OUMAIMA</span>
+      Do you believe that some meetings are written in the stars?
+    </div>
+
+    <div class="message him">
+      <span class="name">ISSAM</span>
+      Perhaps. But I believe the most beautiful stories begin unexpectedly.
+    </div>
+
+    <div class="message her">
+      <span class="name">OUMAIMA</span>
+      And what if this is just the beginning?
+    </div>
+
+    <div class="message him">
+      <span class="name">ISSAM</span>
+      Then I hope the universe is generous enough to give us many more chapters.
+    </div>
+
+  </div>
+</section>
+
+<div class="line"></div>
+
+
+<!-- SCENE 2 -->
+
+<section class="scene">
+
+  <img
+  src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1000"
+  alt="Dreamy sunset">
+
+  <h2>Dreams Beneath The Stars</h2>
+
+  <p class="description">
+    A thousand dreams, and one shared horizon.
+  </p>
+
+  <div class="chat">
+
+    <div class="message her">
+      <span class="name">OUMAIMA</span>
+      If you could live anywhere in the world, where would you go?
+    </div>
+
+    <div class="message him">
+      <span class="name">ISSAM</span>
+      Somewhere peaceful. A little house surrounded by nature, far from the noise of the world.
+    </div>
+
+    <div class="message her">
+      <span class="name">OUMAIMA</span>
+      With a garden, flowers, and beautiful sunsets?
+    </div>
+
+    <div class="message him">
+      <span class="name">ISSAM</span>
+      And a window where we could watch the rain together, with books and warm coffee.
+    </div>
+
+  </div>
+</section>
+
+<div class="line"></div>
+
+
+<!-- SCENE 3 -->
+
+<section class="scene">
+
+  <img
+  src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1000"
+  alt="Old library">
+
+  <h2>Our Little World</h2>
+
+  <p class="description">
+    A quiet afternoon, a thousand conversations.
+  </p>
+
+  <div class="chat">
+
+    <div class="message her">
+      <span class="name">OUMAIMA</span>
+      What do you love most about the little things in life?
+    </div>
+
+    <div class="message him">
+      <span class="name">ISSAM</span>
+      Old books, handwritten letters, classical music, and conversations that make us forget about time.
+    </div>
+
+    <div class="message her">
+      <span class="name">OUMAIMA</span>
+      You make ordinary moments sound extraordinary.
+    </div>
+
+    <div class="message him">
+      <span class="name">ISSAM</span>
+      Perhaps beauty was never in the moment itself, but in the person sharing it with us.
+    </div>
+
+  </div>
+</section>
+
+<div class="line"></div>
+
+
+<!-- SCENE 4 -->
+
+<section class="scene">
+
+  <img
+  src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1000"
+  alt="Romantic wedding">
+
+  <h2>A Promise To Tomorrow</h2>
+
+  <p class="description">
+    Not a perfect life, but a beautiful one together.
+  </p>
+
+  <div class="chat">
+
+    <div class="message her">
+      <span class="name">OUMAIMA</span>
+      Do you ever wonder what the future holds for us?
+    </div>
+
+    <div class="message him">
+      <span class="name">ISSAM</span>
+      I don't know what tomorrow brings, but I know that every beautiful journey begins with a little courage.
+    </div>
+
+    <div class="message her">
+      <span class="name">OUMAIMA</span>
+      And what if life becomes difficult?
+    </div>
+
+    <div class="message him">
+      <span class="name">ISSAM</span>
+      Then we will remember why the journey was worth beginning.
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FINAL -->
+
+<div class="controls">
+  <button onclick="showFinal()">
+    Discover Our Ending ♡
+  </button>
+</div>
+
+<section id="final">
+
+  <h2>Oumaima & Issam</h2>
+
+  <p>
+    "If I could write a thousand stories,
+    I would still choose the one where
+    our paths cross, our dreams meet,
+    and our hearts find a home in each other."
+  </p>
+
+  <h2>Forever & Always ♡</h2>
+
+  <button onclick="location.reload()">
+    Read Again
+  </button>
+
+</section>
+
+
+<footer>
+  MADE OF DREAMS, LOVE & ETERNITY
+  <br><br>
+  OUMAIMA ♡ ISSAM
+</footer>
+
+
+<script>
+
+function showFinal() {
+
+  document.getElementById("final").style.display="block";
+
+  document.getElementById("final").scrollIntoView({
+    behavior:"smooth"
+  });
+
+  for(let i=0;i<30;i++) {
+    setTimeout(createHeart,i*150);
+  }
+
+}
+
+function createHeart() {
+
+  let h=document.createElement("div");
+
+  h.className="heart";
+
+  h.innerHTML=["♡","♥","✧","❀"][Math.floor(Math.random()*4)];
+
+  h.style.left=Math.random()*100+"vw";
+
+  h.style.fontSize=(15+Math.random()*22)+"px";
+
+  h.style.animationDuration=(5+Math.random()*5)+"s";
+
+  document.body.appendChild(h);
+
+  setTimeout(()=>h.remove(),10000);
+
+}
+
+setInterval(createHeart,1800);
+
+</script>
+
+</body>
+</html>
